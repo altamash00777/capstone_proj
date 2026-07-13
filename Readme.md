@@ -1,6 +1,6 @@
 # Capstone Project
 
-An AI-powered application my capstone project.
+An AI-powered application built for my capstone project.
 
 ## 🚀 Tech Stack
 
